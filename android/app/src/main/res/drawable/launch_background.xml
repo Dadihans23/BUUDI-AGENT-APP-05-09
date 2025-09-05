@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- <item>
+        <bitmap android:gravity="fill" android:src="@drawable/background"/>
+    </item>
+    <item>
+        <bitmap android:gravity="center" android:src="@drawable/splash"/>
+    </item> -->
+
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash"
+            android:tileMode="disabled"
+            android:viewportWidth="1080"
+            android:viewportHeight="1920">
+            <animation-list android:oneshot="true">
+                <item android:duration="500">
+                    <bitmap android:gravity="center" android:src="@drawable/splash" />
+                </item>
+            </animation-list>
+        </bitmap>
+    </item>
+</layer-list>

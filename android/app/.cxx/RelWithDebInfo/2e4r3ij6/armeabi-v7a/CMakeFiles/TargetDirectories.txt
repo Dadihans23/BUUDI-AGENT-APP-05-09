@@ -1,0 +1,2 @@
+C:/AppDev/Agent app/android/app/.cxx/RelWithDebInfo/2e4r3ij6/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/AppDev/Agent app/android/app/.cxx/RelWithDebInfo/2e4r3ij6/armeabi-v7a/CMakeFiles/rebuild_cache.dir

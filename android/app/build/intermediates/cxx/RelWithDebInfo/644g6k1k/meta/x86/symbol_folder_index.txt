@@ -1,0 +1,1 @@
+C:\git_project\cervo\Agent app\android\app\build\intermediates\cxx\RelWithDebInfo\644g6k1k\obj\x86

@@ -1,0 +1,2 @@
+C:/Users/HP I7/Downloads/Agent app_01_09/android/app/.cxx/RelWithDebInfo/27i2t6d6/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/HP I7/Downloads/Agent app_01_09/android/app/.cxx/RelWithDebInfo/27i2t6d6/armeabi-v7a/CMakeFiles/rebuild_cache.dir

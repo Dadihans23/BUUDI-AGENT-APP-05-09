@@ -1,0 +1,2 @@
+C:/git_project/cervo/Agent app/android/app/.cxx/RelWithDebInfo/z1z6b3v6/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/git_project/cervo/Agent app/android/app/.cxx/RelWithDebInfo/z1z6b3v6/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+C:/git_project/cervo/Agent app/android/app/.cxx/Debug/zz32164h/x86/CMakeFiles/edit_cache.dir
+C:/git_project/cervo/Agent app/android/app/.cxx/Debug/zz32164h/x86/CMakeFiles/rebuild_cache.dir
