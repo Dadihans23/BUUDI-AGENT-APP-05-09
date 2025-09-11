@@ -189,7 +189,7 @@ class ProfileController extends GetxController implements GetxService {
   }
 
   void onChangeGender(String select){
-    _gender = select;
+    _gender = "MERCHANT";
     update();
   }
 

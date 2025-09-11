@@ -8,6 +8,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import 'gender_card_widget.dart';
+
+
 class GenderFieldWidget extends StatelessWidget {
   final bool fromEditProfile;
   const GenderFieldWidget({
@@ -42,45 +44,45 @@ class GenderFieldWidget extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                'select_your_gender'.tr,
-                style: rubikMedium.copyWith(
-                  color: Theme.of(context).textTheme.bodyLarge!.color,
-                  fontSize: Dimensions.fontSizeExtraLarge,
-                ),
-              ),
+              // Text(
+              //   'select_your_gender'.tr,
+              //   style: rubikMedium.copyWith(
+              //     color: Theme.of(context).textTheme.bodyLarge!.color,
+              //     fontSize: Dimensions.fontSizeExtraLarge,
+              //   ),
+              // ),
               const SizedBox(
                 height: Dimensions.paddingSizeDefault,
               ),
-              SingleChildScrollView(
-                scrollDirection: Axis.horizontal,
-                child: Row(
-                  children: [
-                    GenderCardWidget(
-                      icon: Images.male,
-                      text: 'male'.tr,
-                      color: gender == 'Male' ? Theme.of(context).secondaryHeaderColor:ColorResources.genderDefaultColor.withOpacity(0.5),
-                      onTap: ()=> fromEditProfile ? editProfileController.setGender('Male') : profileController.onChangeGender('Male'),
-                    ),
-                    const SizedBox(width: Dimensions.paddingSizeSmall,),
+              // SingleChildScrollView(
+              //   scrollDirection: Axis.horizontal,
+              //   child: Row(
+              //     children: [
+              //       GenderCardWidget(
+              //         icon: Images.male,
+              //         text: 'male'.tr,
+              //         color: gender == 'Male' ? Theme.of(context).secondaryHeaderColor:ColorResources.genderDefaultColor.withOpacity(0.5),
+              //         onTap: ()=> fromEditProfile ? editProfileController.setGender('Male') : profileController.onChangeGender('Male'),
+              //       ),
+              //       const SizedBox(width: Dimensions.paddingSizeSmall,),
 
-                     GenderCardWidget(
-                      icon: Images.female,
-                      text: 'female'.tr,
-                      color: gender == 'Female' ? Theme.of(context).secondaryHeaderColor:ColorResources.genderDefaultColor.withOpacity(0.5),
-                      onTap: () => fromEditProfile ? editProfileController.setGender('Female') : profileController.onChangeGender('Female'),
-                    ),
-                    const SizedBox(width: Dimensions.paddingSizeSmall,),
-                     GenderCardWidget(
-                      icon: Images.other,
-                      text: 'other'.tr,
-                      color: gender == 'Other' ? Theme.of(context).secondaryHeaderColor:ColorResources.genderDefaultColor.withOpacity(0.5),
-                       onTap: () => fromEditProfile ? editProfileController.setGender('Other') : profileController.onChangeGender('Other'),
+              //        GenderCardWidget(
+              //         icon: Images.female,
+              //         text: 'female'.tr,
+              //         color: gender == 'Female' ? Theme.of(context).secondaryHeaderColor:ColorResources.genderDefaultColor.withOpacity(0.5),
+              //         onTap: () => fromEditProfile ? editProfileController.setGender('Female') : profileController.onChangeGender('Female'),
+              //       ),
+              //       const SizedBox(width: Dimensions.paddingSizeSmall,),
+              //        GenderCardWidget(
+              //         icon: Images.other,
+              //         text: 'other'.tr,
+              //         color: gender == 'Other' ? Theme.of(context).secondaryHeaderColor:ColorResources.genderDefaultColor.withOpacity(0.5),
+              //          onTap: () => fromEditProfile ? editProfileController.setGender('Other') : profileController.onChangeGender('Other'),
 
-                     ),
-                  ],
-                ),
-              )
+              //        ),
+              //     ],
+              //   ),
+              // )
             ],
           ),
     );

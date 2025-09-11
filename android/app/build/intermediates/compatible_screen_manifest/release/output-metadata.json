@@ -4,7 +4,7 @@
     "type": "COMPATIBLE_SCREEN_MANIFEST",
     "kind": "Directory"
   },
-  "applicationId": "com.buudiafrica_agent.app",
+  "applicationId": "com.buudiafrica_merchant.app",
   "variantName": "release",
   "elements": []
 }

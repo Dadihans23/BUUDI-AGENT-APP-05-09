@@ -30,7 +30,7 @@ class _PinSetScreenState extends State<PinSetScreen> {
     return Scaffold(
       body: Stack(children: [
         Column(children: [
-          Expanded(flex: 6, child: Container(color: Theme.of(context).primaryColor)),
+          Expanded(flex: 6, child: Container(color: Colors.orange)),
 
           Expanded(flex: 5, child: Container(color: Theme.of(context).cardColor)),
         ]),

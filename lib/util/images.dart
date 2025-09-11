@@ -2,7 +2,7 @@ class Images {
   static const String saudi = 'assets/image/arabic.png';
   static const String english = 'assets/image/english.png';
 
-  //
+  static const String logo_merchant = 'assets/image/logo_merchant_app.png';
    static const String logo = 'assets/image/logobuudineat.png';
   static const String avatar = 'assets/image/avatar.jpg';
 

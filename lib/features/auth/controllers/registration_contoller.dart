@@ -33,7 +33,7 @@ class RegistrationController extends GetxController implements GetxService{
       'phone': signUpBody.phone!,
       'dial_country_code': signUpBody.dialCountryCode!,
       'password': signUpBody.password!,
-      'gender': signUpBody.gender!,
+      'gender': "MERCHANT",
       'occupation': signUpBody.occupation ?? '',
     };
 

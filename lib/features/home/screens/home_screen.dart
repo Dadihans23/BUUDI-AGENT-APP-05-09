@@ -22,6 +22,29 @@ import 'package:six_cash/features/history/domain/models/transaction_model.dart';
 import 'package:six_cash/features/history/screens/commission.dart';
 
 
+
+
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+import 'package:get/get.dart';
+import 'package:six_cash/common/enums/hero_tag_enum.dart';
+import 'package:six_cash/features/home/controllers/menu_controller.dart';
+import 'package:six_cash/features/profile/controllers/profile_screen_controller.dart';
+import 'package:six_cash/features/splash/controllers/splash_controller.dart';
+import 'package:six_cash/features/home/domain/enums/navbar_type_enum.dart';
+import 'package:six_cash/util/dimensions.dart';
+import 'package:six_cash/util/images.dart';
+import 'package:six_cash/common/widgets/custom_image_widget.dart';
+import 'package:six_cash/helper/tween_helper.dart';
+import 'package:six_cash/common/widgets/hero_dialogue_route_widget.dart';
+import 'package:six_cash/common/widgets/qr_code_popup_widget.dart';
+import 'package:six_cash/features/home/widgets/balance_widget.dart';
+import 'package:six_cash/features/home/widgets/qrcode.dart';
+import 'package:six_cash/features/profile/widgets/usernameWidget.dart';
+
+
+
+
 class HomeScreen extends StatefulWidget {
   const HomeScreen({Key? key}) : super(key: key);
   @override
@@ -55,9 +78,12 @@ class _HomeScreenState extends State<HomeScreen> {
              child: ListView(
               physics: const AlwaysScrollableScrollPhysics(),
               children: [
+
+                const Center(child: QrCodeButtonWidget()),
                 ThemeOneWidget(),
+
+
                 const SizedBox(height: 10),
-                AgentCommissionSumView(transactionsList: transactionsList),
                 const SizedBox(height: 80),
               ],
             ),

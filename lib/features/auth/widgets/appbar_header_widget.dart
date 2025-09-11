@@ -21,12 +21,12 @@ class AppbarHeaderWidget extends StatelessWidget {
         children: [
           const CustomLogoWidget(height: 50.0, width: 50.0),
 
-          RoundedButtonWidget(
-            buttonText: languageText,
-            onTap: AppConstants.languages.length > 1 ? (){
-              Get.toNamed(RouteHelper.getChoseLanguageRoute());
-            } : null,
-          ),
+          // RoundedButtonWidget(
+          //   buttonText: languageText,
+          //   onTap: AppConstants.languages.length > 1 ? (){
+          //     Get.toNamed(RouteHelper.getChoseLanguageRoute());
+          //   } : null,
+          // ),
         ],
       ),
     );

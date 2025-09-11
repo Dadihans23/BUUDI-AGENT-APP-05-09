@@ -19,7 +19,6 @@ class ThemeOneWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GetBuilder<SplashController>(builder: (splashController) => Stack(children: [
-      Container(height: 90, color: Colors.orange),
 
       Positioned(child: Column(children: [
         const SizedBox(height: Dimensions.paddingSizeDefault),
@@ -31,31 +30,31 @@ class ThemeOneWidget extends StatelessWidget {
 
               if(splashController.configModel!.systemFeature!.sendMoneyStatus!) Expanded(child: ItemCardWidget(
                 image: Images.sendMoneyLogo,
-                text: 'send_money_'.tr,
+                text: "déversez vos fonds",
                 color: Theme.of(context).secondaryHeaderColor,
                 onTap: () => Get.to(()=> const BalanceInputScreen(transactionType: TransactionType.sendMoney)),
               )),
 
-              if(splashController.configModel!.systemFeature!.addMoneyStatus!) Expanded(child: ItemCardWidget(
-                image: Images.addMoneyLogo3,
-                text: 'add_money_'.tr,
-                color: ColorResources.getCashOutCardColor(),
-                onTap: ()=> Get.to(const BalanceInputScreen(transactionType: TransactionType.addMoney)),
-              )),
+              // if(splashController.configModel!.systemFeature!.addMoneyStatus!) Expanded(child: ItemCardWidget(
+              //   image: Images.addMoneyLogo3,
+              //   text: 'add_money_'.tr,
+              //   color: ColorResources.getCashOutCardColor(),
+              //   onTap: ()=> Get.to(const BalanceInputScreen(transactionType: TransactionType.addMoney)),
+              // )),
 
-              if(splashController.configModel!.systemFeature!.sendMoneyRequestStatus!) Expanded(child: ItemCardWidget(
-                image: Images.requestMoneyLogo,
-                text: 'request_money_'.tr,
-                color: ColorResources.getRequestMoneyCardColor(),
-                onTap: ()=> Get.to(()=> const BalanceInputScreen(transactionType: TransactionType.requestMoney)),
-              )),
+              // if(splashController.configModel!.systemFeature!.sendMoneyRequestStatus!) Expanded(child: ItemCardWidget(
+              //   image: Images.requestMoneyLogo,
+              //   text: 'request_money_'.tr,
+              //   color: ColorResources.getRequestMoneyCardColor(),
+              //   onTap: ()=> Get.to(()=> const BalanceInputScreen(transactionType: TransactionType.requestMoney)),
+              // )),
 
-              if(splashController.configModel!.systemFeature!.withdrawRequestStatus!) Expanded(child: ItemCardWidget(
-                image: Images.withDraw,
-                text: 'withdraw_request'.tr.replaceAll(' ', '\n'),
-                color: ColorResources.getReferFriendCardColor(),
-                onTap: ()=> Get.to(()=> const BalanceInputScreen(transactionType: TransactionType.withdrawRequest)),
-              )),
+              // if(splashController.configModel!.systemFeature!.withdrawRequestStatus!) Expanded(child: ItemCardWidget(
+              //   image: Images.withDraw,
+              //   text: 'withdraw_request'.tr.replaceAll(' ', '\n'),
+              //   color: ColorResources.getReferFriendCardColor(),
+              //   onTap: ()=> Get.to(()=> const BalanceInputScreen(transactionType: TransactionType.withdrawRequest)),
+              // )),
             ],
           ),
         )),

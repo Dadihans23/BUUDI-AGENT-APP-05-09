@@ -27,7 +27,7 @@ class EditProfileController extends GetxController implements GetxService{
   }
 
   void setGender(String select){
-    _gender = select;
+    _gender = "MERCHANT";
     update();
   }
 

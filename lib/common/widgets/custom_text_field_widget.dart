@@ -85,7 +85,20 @@ class _CustomTextFieldWidgetState extends State<CustomTextFieldWidget> {
         contentPadding: const EdgeInsets.symmetric(vertical: 16, horizontal: 22),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10.0),
-          borderSide: const BorderSide(style: BorderStyle.none, width: 0),
+          borderSide: const BorderSide(style: BorderStyle.solid, width: 0.1 , color: Colors.blueGrey),
+          
+        ),
+        enabledBorder: OutlineInputBorder(
+         borderRadius: BorderRadius.circular(10.0),
+         borderSide: BorderSide(color: Colors.grey.shade300,  width: 1), // bordure quand inactif
+        ),
+        focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(10.0),
+          borderSide: BorderSide(color: Colors.blue.shade500, width: 1), // bordure quand focus
+        ),
+        errorBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(10.0),
+          borderSide: BorderSide(color: Colors.red), // bordure quand erreur
         ),
         isDense: true,
         hintText: widget.hintText,

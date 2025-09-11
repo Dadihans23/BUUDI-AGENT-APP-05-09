@@ -115,23 +115,23 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       onTap: () => Get.to(()=> const RequestedListScreen(requestType: RequestType.withdraw)),
                     ),
 
-                    CustomInkWellWidget(
-                      child: widget.MenuItemWidget(
-                        image: Images.sendRequestLogo,
-                        title: 'send_requests'.tr,
-                      ),
-                      onTap: () => Get.to(()=> const RequestedListScreen(requestType: RequestType.sendRequest)),
-                    ),
+                    // CustomInkWellWidget(
+                    //   child: widget.MenuItemWidget(
+                    //     image: Images.sendRequestLogo,
+                    //     title: 'send_requests'.tr,
+                    //   ),
+                    //   onTap: () => Get.to(()=> const RequestedListScreen(requestType: RequestType.sendRequest)),
+                    // ),
 
-                   if(transactionTableModelList.isNotEmpty) CustomInkWellWidget(
-                      child: widget.MenuItemWidget(
-                        image: Images.transactionLimit,
-                        title: 'transaction_limit'.tr,
-                      ),
-                      onTap: () => Get.to(()=> TransactionLimitScreen(
-                        transactionTableModelList: transactionTableModelList,
-                      )),
-                    ),
+                  //  if(transactionTableModelList.isNotEmpty) CustomInkWellWidget(
+                  //     child: widget.MenuItemWidget(
+                  //       image: Images.transactionLimit,
+                  //       title: 'transaction_limit'.tr,
+                  //     ),
+                  //     onTap: () => Get.to(()=> TransactionLimitScreen(
+                  //       transactionTableModelList: transactionTableModelList,
+                  //     )),
+                  //   ),
 
                     CustomInkWellWidget(
                       child: widget.MenuItemWidget(
@@ -141,9 +141,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       onTap:()=> Get.toNamed(RouteHelper.getChangePinRoute()),
                     ),
 
-                    if(authController.isBiometricSupported) StatusMenuWidget(
-                      title: 'biometric_login'.tr, leading: SizedBox(width: 25,child: Image.asset(Images.fingerprint)), isAuth: true,
-                    ),
+                    // if(authController.isBiometricSupported) StatusMenuWidget(
+                    //   title: 'biometric_login'.tr, leading: SizedBox(width: 25,child: Image.asset(Images.fingerprint)), isAuth: true,
+                    // ),
 
                     if(splashController.configModel?.selfDelete == true)
                     CustomInkWellWidget(
@@ -168,13 +168,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       },
                     ),
 
-                   if(AppConstants.languages.length > 1) CustomInkWellWidget(
-                      child: widget.MenuItemWidget(
-                        image: Images.languageLogo,
-                        title: 'change_language'.tr,
-                      ),
-                      onTap:()=> Get.toNamed(RouteHelper.getChoseLanguageRoute()),
-                    ),
+                  //  if(AppConstants.languages.length > 1) CustomInkWellWidget(
+                  //     child: widget.MenuItemWidget(
+                  //       image: Images.languageLogo,
+                  //       title: 'change_language'.tr,
+                  //     ),
+                  //     onTap:()=> Get.toNamed(RouteHelper.getChoseLanguageRoute()),
+                  //   ),
 
                     // if(Get.find<SplashController>().configModel!.twoFactor!)
                     //   GetBuilder<ProfileController>(builder: (profileController){
@@ -185,48 +185,48 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     //     );
                     //   }),
 
-                    GetBuilder<ProfileController>(builder: (profileController){
-                      return Container(
-                        padding: const EdgeInsets.only(
-                          top: Dimensions.paddingSizeSmall,
-                          bottom: Dimensions.paddingSizeSmall,
-                        ),
-                        child: Row( children: [
-                          Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeDefault),
-                            child: Image.asset(
-                              Images.changeTheme,
-                              width: Dimensions.fontSizeOverOverLarge,
-                            ),
-                          ),
+                    // GetBuilder<ProfileController>(builder: (profileController){
+                    //   return Container(
+                    //     padding: const EdgeInsets.only(
+                    //       top: Dimensions.paddingSizeSmall,
+                    //       bottom: Dimensions.paddingSizeSmall,
+                    //     ),
+                    //     child: Row( children: [
+                    //       Padding(
+                    //         padding: const EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeDefault),
+                    //         child: Image.asset(
+                    //           Images.changeTheme,
+                    //           width: Dimensions.fontSizeOverOverLarge,
+                    //         ),
+                    //       ),
 
-                          Text(
-                            'dark_mode'.tr,style: rubikRegular.copyWith(fontSize: Dimensions.fontSizeLarge),
-                          ),
-                          const Spacer(),
+                    //       Text(
+                    //         'dark_mode'.tr,style: rubikRegular.copyWith(fontSize: Dimensions.fontSizeLarge),
+                    //       ),
+                    //       const Spacer(),
 
 
-                          InkWell(
-                            splashColor: Colors.transparent,
-                            highlightColor: Colors.transparent,
-                            onTap:()=> profileController.onChangeTheme(),
-                            child: Transform.scale(scale: 1, child: Switch(
-                              onChanged: (_){
-                                profileController.onChangeTheme();
-                              },
-                              value: profileController.isSwitched,
-                              activeColor: Theme.of(context).primaryColor,
-                              activeTrackColor: Colors.white,
-                              inactiveThumbColor: Theme.of(context).primaryColor,
-                              inactiveTrackColor: Colors.black26,
-                            )),
-                          ),
-                          const SizedBox(width: Dimensions.paddingSizeSmall),
+                    //       InkWell(
+                    //         splashColor: Colors.transparent,
+                    //         highlightColor: Colors.transparent,
+                    //         onTap:()=> profileController.onChangeTheme(),
+                    //         child: Transform.scale(scale: 1, child: Switch(
+                    //           onChanged: (_){
+                    //             profileController.onChangeTheme();
+                    //           },
+                    //           value: profileController.isSwitched,
+                    //           activeColor: Theme.of(context).primaryColor,
+                    //           activeTrackColor: Colors.white,
+                    //           inactiveThumbColor: Theme.of(context).primaryColor,
+                    //           inactiveTrackColor: Colors.black26,
+                    //         )),
+                    //       ),
+                    //       const SizedBox(width: Dimensions.paddingSizeSmall),
 
-                        ],
-                        ),
-                      );
-                    },)
+                    //     ],
+                    //     ),
+                    //   );
+                    // },)
 
                   ]),
 
@@ -239,10 +239,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         onTap: () => Get.toNamed(RouteHelper.getSupportRoute()),
                       ),
 
-                    CustomInkWellWidget(
-                      child: widget.MenuItemWidget(image: Images.questionLogo, title: "Nos agences"),
-                      onTap:()=> Get.toNamed(RouteHelper.faq),
-                    ),
+                    // CustomInkWellWidget(
+                    //   child: widget.MenuItemWidget(image: Images.questionLogo, title: "Nos agences"),
+                    //   onTap:()=> Get.toNamed(RouteHelper.faq),
+                    // ),
                   ],),
 
                   ProfileHeaderWidget(title: 'policies'.tr),

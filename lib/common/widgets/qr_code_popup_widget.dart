@@ -31,12 +31,12 @@ class QrCodePopupWidget extends StatelessWidget {
               child: GetBuilder<ProfileController>(
                 builder: (controller) {
                   return SizedBox(
-                    width: MediaQuery.of(context).size.width * 0.8,
-                    height: MediaQuery.of(context).size.width * 0.8,
+                    width: MediaQuery.of(context).size.width * 0.85,
+                    height: MediaQuery.of(context).size.width * 0.85,
                     child: SvgPicture.string(
                       qrCode,
                       fit: BoxFit.contain,
-                      width: size.width * 0.8,
+                      width: size.width * 0.85,
                     ),
                   );
                 },

@@ -31,7 +31,7 @@
     </queries>
 
     <application
-        android:label="BUUDI Agent"
+        android:label="MERCHANT APP"
         android:name="${applicationName}"
         android:requestLegacyExternalStorage="true"
         android:usesCleartextTraffic="true"

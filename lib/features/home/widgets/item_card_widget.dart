@@ -14,7 +14,7 @@ class ItemCardWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
      return Container(
-       margin: const EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeExtraSmall),
+       margin: const EdgeInsets.symmetric(horizontal: 60 ,),
        decoration: BoxDecoration(borderRadius: BorderRadius.circular(Dimensions.radiusSizeDefault), color: color,
          boxShadow: [BoxShadow(color: Theme.of(context).cardColor.withOpacity(0.1), blurRadius: 40, offset: const Offset(0, 4))]),
 

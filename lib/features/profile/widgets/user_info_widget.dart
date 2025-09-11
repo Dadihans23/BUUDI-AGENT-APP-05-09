@@ -34,23 +34,23 @@ class UserInfoWidget extends StatelessWidget {
                 profileController.profileModel != null?
                 Row(
                   children: [
-                    Container(
-                      width: Dimensions.radiusSizeOverLarge,
-                      height: Dimensions.radiusSizeOverLarge,
-                      decoration: BoxDecoration(
-                        borderRadius: const BorderRadius.all(Radius.circular(Dimensions.radiusProfileAvatar)),
-                        border: Border.all(width: 1, color: Theme.of(context).highlightColor),
-                      ),
-                      child: ClipRRect(
-                        borderRadius: const BorderRadius.all(Radius.circular(Dimensions.radiusProfileAvatar)),
-                        child: CustomImageWidget(
-                          fit: BoxFit.cover,
-                          image: "${Get.find<SplashController>().configModel!.baseUrls!.agentImageUrl}/${
-                              profileController.profileModel!.image}",
-                          placeholder: Images.avatar,
-                        ),
-                      ),
-                    ),
+                    // Container(
+                    //   width: Dimensions.radiusSizeOverLarge,
+                    //   height: Dimensions.radiusSizeOverLarge,
+                    //   decoration: BoxDecoration(
+                    //     borderRadius: const BorderRadius.all(Radius.circular(Dimensions.radiusProfileAvatar)),
+                    //     border: Border.all(width: 1, color: Theme.of(context).highlightColor),
+                    //   ),
+                    //   child: ClipRRect(
+                    //     borderRadius: const BorderRadius.all(Radius.circular(Dimensions.radiusProfileAvatar)),
+                    //     child: CustomImageWidget(
+                    //       fit: BoxFit.cover,
+                    //       image: "${Get.find<SplashController>().configModel!.baseUrls!.agentImageUrl}/${
+                    //           profileController.profileModel!.image}",
+                    //       placeholder: Images.avatar,
+                    //     ),
+                    //   ),
+                    // ),
                     const SizedBox(width: Dimensions.paddingSizeSmall),
 
                     Column(

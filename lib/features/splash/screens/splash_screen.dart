@@ -49,7 +49,7 @@ class _SplashScreenState extends State<SplashScreen> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Image.asset(Images.logo, height: 175),
+            Image.asset(Images.logo_merchant, height: 230),
             SizedBox(height: 20),
             CircularProgressIndicator(),
             SizedBox(height: 20),

@@ -5,6 +5,9 @@ import 'package:six_cash/helper/price_converter.dart';
 import 'package:six_cash/util/dimensions.dart';
 import 'package:six_cash/util/styles.dart';
 
+import 'package:six_cash/features/profile/widgets/usernameWidget.dart';
+
+
 class BalanceWidget extends StatefulWidget {
   const BalanceWidget({Key? key}) : super(key: key);
 
@@ -34,6 +37,7 @@ class _BalanceWidgetState extends State<BalanceWidget> {
                             : '****',
                         style: rubikMedium.copyWith(
                           color: Colors.white,
+                          letterSpacing: 2,
                           fontSize: Dimensions.fontSizeExtraLarge,
                         ),
                       )
@@ -42,6 +46,7 @@ class _BalanceWidgetState extends State<BalanceWidget> {
                             ? PriceConverter.convertPrice(0.0)
                             : '****',
                         style: rubikMedium.copyWith(
+                          letterSpacing: 2,
                           color: Colors.white,
                           fontSize: Dimensions.fontSizeExtraLarge,
                         ),
@@ -53,7 +58,7 @@ class _BalanceWidgetState extends State<BalanceWidget> {
             Row(
               children: [
                  Text(
-                    "UV disponible",
+                    "SOLDE DISPONIBLE ",
                     style: rubikLight.copyWith(
                       color: Colors.white,
                     ),
@@ -72,7 +77,9 @@ class _BalanceWidgetState extends State<BalanceWidget> {
                   },
                 )
               ],
-            )
+            ),
+            const UserNameWidget(),
+
            
             
           ],

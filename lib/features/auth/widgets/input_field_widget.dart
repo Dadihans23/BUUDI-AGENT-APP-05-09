@@ -33,10 +33,15 @@ class _InputFieldWidgetState extends State<InputFieldWidget> {
           horizontal: Dimensions.paddingSizeLarge,
           vertical: Dimensions.paddingSizeLarge),
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 20),
+            child: Text("Nom du gérant" , style: TextStyle(color: Colors.blueAccent , fontSize: 17 , letterSpacing: 2 , fontWeight: FontWeight.bold), ),
+          ),
           CustomTextFieldWidget(
             fillColor: Theme.of(context).cardColor,
-            hintText: 'occupation'.tr,
+            hintText: "Samuel Seutouo",
             isShowBorder: true,
             controller: widget.occupationController,
             focusNode: occupationFocus,
@@ -48,9 +53,14 @@ class _InputFieldWidgetState extends State<InputFieldWidget> {
             height: Dimensions.paddingSizeLarge,
           ),
 
+
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 20),
+            child: Text('Nom de l’entreprise' , style: TextStyle(color: Colors.blueAccent , fontSize: 17 , letterSpacing: 2 , fontWeight: FontWeight.bold), ),
+          ),
           CustomTextFieldWidget(
             fillColor: Theme.of(context).cardColor,
-            hintText: 'first_name'.tr,
+            hintText: 'ex: King Cash 1 ,Anono'.tr,
             isShowBorder: true,
             controller: widget.fNameController,
             focusNode: firstNameFocus,
@@ -62,9 +72,13 @@ class _InputFieldWidgetState extends State<InputFieldWidget> {
             height: Dimensions.paddingSizeLarge,
           ),
 
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 20),
+            child: Text("Nom du guichet" , style: TextStyle(color: Colors.blueAccent , fontSize: 17 , letterSpacing: 2 , fontWeight: FontWeight.bold), ),
+          ),
           CustomTextFieldWidget(
             fillColor: Theme.of(context).cardColor,
-            hintText: 'last_name'.tr,
+            hintText:  "ex: Caisse 1, Guichet pharmacie",
             isShowBorder: true,
             controller: widget.lNameController,
             focusNode: lastNameFocus,

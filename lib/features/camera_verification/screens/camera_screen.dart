@@ -36,6 +36,28 @@ class _CameraScreenState extends State<CameraScreen> {
   @override
   void initState() {
 
+
+
+    
+   
+
+    super.initState();
+
+
+    // ✅ Vérifie si la fonctionnalité skip est disponible
+  bool canSkip = !widget.isBarCodeScan && !widget.fromEditProfile;
+
+  if (canSkip) {
+    // Simule un "skip" automatique
+    Future.delayed(Duration.zero, () {
+      if (widget.fromEditProfile) {
+        Get.off(() => const EditProfileScreen());
+      } else {
+        Get.off(() => const SignUpInformationScreen());
+      }
+    });
+  } else {
+    // Sinon, continue avec la logique normale de la caméra
     Get.find<CameraScreenController>().valueInitialize(widget.fromEditProfile);
 
     Get.find<CameraScreenController>().startLiveFeed(
@@ -43,8 +65,8 @@ class _CameraScreenState extends State<CameraScreen> {
       isHome: widget.isHome,
       transactionType: widget.transactionType,
     );
+  }
 
-    super.initState();
   }
 
 
